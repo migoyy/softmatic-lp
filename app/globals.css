@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #050b17;
+  }
+
+  body {
+    @apply bg-ink-900 text-ink-50 antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    @apply bg-brand-400/30 text-white;
+  }
+}
+
+/* ---------- Utilities ---------- */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  /* Subtle dotted background */
+  .bg-dots {
+    background-image: radial-gradient(
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    );
+    background-size: 18px 18px;
+  }
+
+  /* Animated gradient border */
+  .border-gradient {
+    background: linear-gradient(#0a1628, #0a1628) padding-box,
+      linear-gradient(135deg, #1e5bff, #4881ff, #1e5bff) border-box;
+    border: 1px solid transparent;
+  }
+}
